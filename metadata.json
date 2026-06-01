@@ -1,0 +1,6 @@
+{
+  "name": "HADIGITAL",
+  "description": "Jasa pembuatan website profesional untuk UMKM dan bisnis lokal dengan harga terjangkau.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
